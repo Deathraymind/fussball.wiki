@@ -1,4 +1,4 @@
-Certainly, I can help improve your documentation for setting up a flow in Node-RED. Here's a more organized and clear version of your instructions:
+
 
 **Setting up the Flow in Node-RED**
 
