@@ -1,4 +1,4 @@
-Certainly! Here's a nicely formatted documentation for your GitHub repository:
+
 
 # Node-RED MQTT Data to Database Documentation
 
@@ -75,4 +75,3 @@ you're code would look like this
 
 With this setup, you can efficiently pull data from an MQTT server, parse and format it using the "Edit Change" node, and store it in your chosen database. The key-value pairs extracted from the MQTT data will serve as the keys in your database for easy retrieval and analysis.
 
-Feel free to customize this documentation for your GitHub repository to make it even more informative and user-friendly.
