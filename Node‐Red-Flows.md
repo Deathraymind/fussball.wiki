@@ -46,7 +46,7 @@ you're code would look like this
     jsonDoc["bluescore"] = 2; 
 ```
 
-     You can use the expression editor to extract and format the data like this:
+    #You can use the expression editor to extract and format the data like this:
 
 ```
      {
@@ -56,7 +56,7 @@ you're code would look like this
      }
 ```
 
-     The keys ("temp," "theredscore," "thebluescore") will be used as titles or keys in your database.
+     #The keys ("temp," "theredscore," "thebluescore") will be used as titles or keys in your database.
 
 3. **Database Integration**
 
