@@ -19,6 +19,8 @@ Before you start, make sure you have the following prerequisites in place:
 1. **MQTT Data Ingestion**
 
    - Begin your Node-RED flow by adding an MQTT input node to receive data from your MQTT server.
+
+![](https://github.com/Deathraymind/fussball/blob/main/Pictures/flownoderedin.png)
    
 2. **Edit Change Node Configuration**
 
@@ -28,6 +30,7 @@ Before you start, make sure you have the following prerequisites in place:
    
      - Set `msg.payload` to the value of an expression.
      - In the expression editor, you'll define the key-value pairs you want to extract from the MQTT data and format them as desired.
+![](https://github.com/Deathraymind/fussball/blob/main/Pictures/Change%20Settings.png)
 
      For example, if your MQTT data looks like this:
      
@@ -55,7 +58,7 @@ you're code would look like this
        "thebluescore": msg.payload.bluescore
      }
 ```
-
+![](https://github.com/Deathraymind/fussball/blob/main/Pictures/Screenshot%20from%202024-01-14%2012-31-37.png)
      #The keys ("temp," "theredscore," "thebluescore") will be used as titles or keys in your database.
 
 3. **Database Integration**
