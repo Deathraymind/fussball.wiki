@@ -48,13 +48,13 @@ you're code would look like this
 
      You can use the expression editor to extract and format the data like this:
 
-     ```javascript
+```
      {
        "temp": msg.payload.value,
        "theredscore": msg.payload.redscore,
        "thebluescore": msg.payload.bluescore
      }
-     ```
+```
 
      The keys ("temp," "theredscore," "thebluescore") will be used as titles or keys in your database.
 
